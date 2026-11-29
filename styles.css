@@ -195,7 +195,7 @@ a {
   padding: 4rem 1.5rem;
   background-image:
     linear-gradient(rgba(0, 0, 0, 0.18), rgba(0, 0, 0, 0.58)),
-    url("Photos/coverphoto2.jpeg");
+    url("photos/coverphoto2.jpeg");
   background-position: center;
   background-size: cover;
 }
@@ -587,7 +587,7 @@ a {
   .how-we-serve,
   .upcoming-events {
     padding: 3rem 1rem;
-    margin: .5rem 0;
+    margin: .025rem 0;
   }
 
   .mission_statement {
