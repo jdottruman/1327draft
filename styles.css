@@ -294,6 +294,7 @@ a {
 .serve-card-content h3 {
   margin-bottom: 0.75rem;
   font-size: 1.4rem;
+  color: var(--accent-color);
 }
 
 .serve-card-content p {
