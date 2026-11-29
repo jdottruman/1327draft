@@ -195,7 +195,7 @@ a {
   padding: 4rem 1.5rem;
   background-image:
     linear-gradient(rgba(0, 0, 0, 0.18), rgba(0, 0, 0, 0.58)),
-    url("photos/coverphoto2.jpeg");
+    url("Photos/coverphoto2.jpeg");
   background-position: center;
   background-size: cover;
 }
