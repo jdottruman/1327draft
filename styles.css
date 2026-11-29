@@ -195,7 +195,7 @@ a {
   padding: 4rem 1.5rem;
   background-image:
     linear-gradient(rgba(0, 0, 0, 0.18), rgba(0, 0, 0, 0.58)),
-    url("Photos/coverphoto2.jpeg");
+    url("photos/coverphoto2.jpeg");
   background-position: center;
   background-size: cover;
 }
@@ -523,6 +523,18 @@ a {
     display: flex;
   }
 
+  .nav_hamburger.is-open .nav_hamburger_line:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+  }
+
+  .nav_hamburger.is-open .nav_hamburger_line:nth-child(2) {
+    opacity: 0;
+  }
+
+  .nav_hamburger.is-open .nav_hamburger_line:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+
   .menu_ul {
     flex-direction: column;
     align-items: center;
@@ -549,6 +561,7 @@ a {
     padding: 0.65rem 0.35rem;
     border-radius: 12px;
     font-size: 0.8rem;
+    border: none
   }
 
   .action_icon {
@@ -574,6 +587,7 @@ a {
   .how-we-serve,
   .upcoming-events {
     padding: 3rem 1rem;
+    margin: .5rem 0;
   }
 
   .mission_statement {
