@@ -559,7 +559,7 @@ a {
 
 .banner_action {
   background: rgba(20, 37, 43, 0.48);
-  box-shadow: 0 0 22px rgba(255, 255, 255, 0.22);
+  box-shadow: 0 4px 14px rgba(255, 255, 255, 0.12);
   backdrop-filter: blur(6px);
 }
 
@@ -572,7 +572,7 @@ a {
     min-height: 98px;
     transform: scale(1.04);
   background: rgba(8, 122, 155, 0.78);
-  box-shadow: 0 0 26px rgba(8, 180, 220, 0.65);
+  box-shadow: 0 4px 16px rgba(8, 180, 220, 0.3);
   }
 
   .donate_action .action_icon {
