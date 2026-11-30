@@ -23,6 +23,11 @@ body {
   background:var(--dark-section-color);
 }
 
+body.menu-open {
+  overflow: hidden;
+}
+
+
 a {
   text-decoration: none;
 }
