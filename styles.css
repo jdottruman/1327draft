@@ -549,6 +549,21 @@ a {
     width: 100%;
   }
 
+  .nav_menu .menu_ul {
+  gap: 1.5rem;
+}
+
+.nav_menu .nav_menu_link {
+  display: block;
+  padding: 0.5rem 1rem;
+  font-size: clamp(1.75rem, 8vw, 2.5rem);
+  line-height: 1.2;
+  text-align: center;
+}
+
+
+
+
   /* Shorter mobile banner */
   .top_banner {
     height: 60vh;
@@ -635,7 +650,9 @@ a {
     gap: 1rem;
     padding: 1.1rem;
     text-align: center;
-  }
+    display: flex;
+align-items: center;
+justify-content: space-evenly; }
 
   .event-date {
     flex-basis: 64px;
