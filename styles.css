@@ -195,7 +195,7 @@ a {
   padding: 4rem 1.5rem;
   background-image:
     linear-gradient(rgba(0, 0, 0, 0.18), rgba(0, 0, 0, 0.58)),
-    url("Photos/coverphoto2.jpeg");
+    url("photos/coverphoto2.jpeg");
   background-position: center;
   background-size: cover;
 }
@@ -557,13 +557,11 @@ a {
     gap: 0.6rem;
   }
 
-  .banner_action {
-    min-height: 88px;
-    padding: 0.65rem 0.35rem;
-    border-radius: 12px;
-    font-size: 0.8rem;
-    border: none
-  }
+.banner_action {
+  background: rgba(20, 37, 43, 0.48);
+  box-shadow: 0 0 22px rgba(255, 255, 255, 0.22);
+  backdrop-filter: blur(6px);
+}
 
   .action_icon {
     width: 2rem;
@@ -573,6 +571,8 @@ a {
   .donate_action {
     min-height: 98px;
     transform: scale(1.04);
+  background: rgba(8, 122, 155, 0.78);
+  box-shadow: 0 0 26px rgba(8, 180, 220, 0.65);
   }
 
   .donate_action .action_icon {
