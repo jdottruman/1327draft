@@ -562,27 +562,31 @@ a {
   background: rgba(20, 37, 43, 0.48);
   box-shadow: 0 4px 14px rgba(255, 255, 255, 0.12);
   backdrop-filter: blur(6px);
+    min-height: 80px;
+  padding: 0.6rem;
+  gap: 0.35rem;
+  font-size: 0.85rem;
 }
 
-  .action_icon {
-    width: 2rem;
-    height: 2rem;
-  }
+.action_icon {
+  width: 1.5rem;
+  height: 1.5rem;
+}
 
   .donate_action {
-    min-height: 98px;
-    transform: scale(1.04);
+    min-height: 88px;
+    transform: scale(1);
   background: rgba(8, 122, 155, 0.78);
   box-shadow: 0 4px 16px rgba(8, 180, 220, 0.3);
   }
 
   .donate_action .action_icon {
-    width: 2.25rem;
-    height: 2.25rem;
+    width: 1.7rem;
+    height: 1.7rem;
   }
 
   .donate_action:hover {
-    transform: scale(1.04) translateY(-3px);
+    transform: translateY(-3px);
   }
 
   .mission_statement,
