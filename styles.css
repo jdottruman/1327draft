@@ -175,8 +175,8 @@ a {
   min-height: 128px;
   color: #fff;
   background: var(--accent-color);
-  border-color: rgba(255, 255, 255, 0.8);
-  box-shadow: 0 10px 30px rgba(8, 122, 155, 0.45);
+  border: 2px solid rgba(255, 255, 255, 0.8);
+  box-shadow: none;
   transform: scale(1.08);
 }
 
@@ -187,7 +187,7 @@ a {
 
 .donate_action:hover {
   background: #066781;
-  box-shadow: 0 14px 34px rgba(8, 122, 155, 0.6);
+  box-shadow:none;
   transform: scale(1.08) translateY(-5px);
 }
 
@@ -663,10 +663,11 @@ margin: 10px auto;
 }
 
   .donate_action {
-    min-height: 88px;
-    transform: scale(1);
+  min-height: 88px;
+  transform: scale(1);
   background: rgba(8, 122, 155, 0.78);
-  box-shadow: 0 4px 16px rgba(8, 180, 220, 0.3);
+  border: 2px solid rgba(255, 255, 255, 0.8);
+  box-shadow: none;
   }
 
   .donate_action .action_icon {
@@ -676,6 +677,7 @@ margin: 10px auto;
 
   .donate_action:hover {
     transform: translateY(-3px);
+    box-shadow:none;
   }
 
   .mission_statement,
