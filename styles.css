@@ -686,6 +686,8 @@ margin: 10px auto;
     padding: 3rem 1rem;
     margin: 0.25rem 0;
   }
+  .upcoming-events {
+margin-bottom:0 ;  }
 
   .mission_statement {
     min-height: 360px;
