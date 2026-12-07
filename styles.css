@@ -46,6 +46,12 @@ a {
   padding: 0 20px;
   background: transparent;
 }
+.nav_logo_link {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 100%;
+}
 
 .nav_logo_container,
 .nav_logo {
@@ -175,7 +181,7 @@ a {
   min-height: 128px;
   color: #fff;
   background: var(--accent-color);
-  border: 2px solid rgba(255, 255, 255, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.8);
   box-shadow: none;
   transform: scale(1.08);
 }
